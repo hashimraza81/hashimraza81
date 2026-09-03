@@ -1,5 +1,5 @@
 # 💫 About Me:
-## 🚀 About Me<br><br>👋 Hi, I'm a Flutter Developer with 4+ years of experience building scalable mobile applications.<br><br>🚀 Senior Flutter Developer at Devln — where we build high-performance mobile & web products with modern UI/UX and AI-powered solutions.<br><br>💡 I specialize in:<br>- Flutter (Android & iOS)<br>- REST APIs & Backend Integration (Node.js)<br>- Firebase & Push Notifications<br>- App Store & Play Store Deployment<br>- Clean Architecture & Scalable Systems<br><br>🌱 Currently exploring AI integrations and advanced backend architecture.<br><br>⚡ I focus on building digital products that are not just functional — but revenue-driven and user-focused.
+## 🚀 About Me<br><br>👋 Hi, I'm a Flutter Developer with 3+ years of experience building scalable mobile applications.<br><br>🚀 Senior Flutter Developer at Devln where we build high-performance mobile & web products with modern UI/UX and AI-powered solutions.<br><br>💡 I specialize in:<br>- Flutter (Android & iOS)<br>- REST APIs & Backend Integration (Node.js)<br>- Firebase & Push Notifications<br>- App Store & Play Store Deployment<br>- Clean Architecture & Scalable Systems<br><br>🌱 Currently exploring AI integrations and advanced backend architecture.<br><br>⚡ I focus on building digital products that are not just functional but revenue-driven and user-focused.
 
 
 ## 🌐 Socials:
